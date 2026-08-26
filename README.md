@@ -1,5 +1,7 @@
 # ZAF
 
+**WATCH THE BUILD** https://www.youtube.com/watch?v=Y7Yr9n2ne7s
+
 **ZAF** is a custom archive/container format built from scratch in C and C++.
 
 The project started as an experiment in understanding how archive formats work internally — from metadata and file records to offsets and raw file bytes.
